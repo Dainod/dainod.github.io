@@ -91,6 +91,7 @@ form button:hover{background:#2a3b6b}
  .side{border-right:0;border-bottom:1px solid var(--line)}
  footer span{display:none}
 }
+.mt36{margin-top:36px}.mb14{margin-bottom:14px}.code-pre{margin:0;font:inherit;white-space:pre-wrap}
 </style>
 </head>
 <body>
@@ -112,11 +113,11 @@ ADSO SENA
 <br>
 Ciudad :Itagüí
   <div class="role">&gt; Desarrollador Full Stack</div>
-  <p class="c" style="margin-top:36px">// mira mis proyectos en la pestaña de arriba<br>// o encuéntrame en GitHub:<br><span class="k">const</span> <span class="g">githubLink</span> = <span class="o">“https://github.com/Dainod”</span></p>
+  <p class="c mt36">// mira mis proyectos en la pestaña de arriba<br>// o encuéntrame en GitHub:<br><span class="k">const</span> <span class="g">githubLink</span> = <span class="o">“https://github.com/Dainod”</span><br>
   <span class="k">const</span> <span class="g">Correo</span> = <span class="o">“daduu05@gmail.com”</span></p>
  </div>
  <div class="panel game">
-  <div class="board"><canvas id="cv" width="220" height="320" aria-label="Juego de la culebrita"></canvas><button id="go" type="button">start-game</button></div>
+  <div class="board"><canvas id="cv" width="220" height="320" role="img" aria-label="Juego de la culebrita"></canvas><button id="go" type="button">start-game</button></div>
   <div class="ctl">
    <div class="keys"><span class="c">// usa las flechas<br>// del teclado</span>
     <button type="button" data-d="u" aria-label="Arriba">▲</button>
@@ -143,7 +144,7 @@ Ciudad :Itagüí
   <div class="ln"><i>9</i><span class="c"> */</span></div>
  </div>
  <div>
-  <div class="c" style="margin-bottom:14px">// tecnologías que uso</div>
+  <div class="c mb14">// tecnologías que uso</div>
   <div class="card"><b>Lenguajes y frameworks</b><br>Read Native · JavaScript · TypeScript · Node.js · Java · Python</div>
   <div class="card"><b>Datos e infraestructura</b><br>PostgreSQL · SQL · Prisma · Docker · Railway</div>
   <div class="card"><b>Automatización e IA</b><br>n8n · Ollama · Extracción de datos con IA</div>
@@ -153,9 +154,9 @@ Ciudad :Itagüí
 <section id="projects"><div class="proj">
  <div class="side"><h3>▾ tecnologías</h3>
   <div id="flt"></div>
-  
-  
-  
+
+
+
  </div>
  <div class="grid" id="grid"></div>
 </div></section>
@@ -163,14 +164,14 @@ Ciudad :Itagüí
 <section id="contact"><div class="contact">
  <div>
   <form id="f">
-   <label>_nombre:<input name="n" autocomplete="name" value=""></label>
+   <label>_nombre:<input name="n" type="text" autocomplete="name" value=""></label>
    <label>_correo:<input name="e" type="email" autocomplete="email"></label>
    <label>_mensaje:<textarea name="m"></textarea></label>
    <button type="submit">enviar-mensaje</button>
    <p id="ok" role="status"></p>
   </form>
  </div>
- <div><pre id="code" style="margin:0;font:inherit;white-space:pre-wrap"></pre></div>
+ <div><pre id="code" class="code-pre"></pre></div>
 </div></section>
 </main>
 <footer><span>encuéntrame en:</span><a href="https://github.com/Dainod" target="_blank" rel="noopener">github</a><a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener">linkedin</a><a href="mailto:tu@correo.com">correo</a></footer>
